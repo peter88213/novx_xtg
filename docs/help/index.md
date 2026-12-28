@@ -44,7 +44,7 @@ default values
 
 The XTG file format uses the *XPress Tags* language, the knowledge of
 which is assumed. You canownload the manual *A Guide to XPress Tags* for
-your program version from the *Quark* web site.
+your program version from the *Quark* website.
 
 ### novelibre text markup
 
